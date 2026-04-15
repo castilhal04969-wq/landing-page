@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CÔNG TY TNHH THƯƠNG MẠI CƠ ĐIỆN TRÍ VIỆT</title>
+  <style>
+    :root {
+      --primary: #0f4c81;
+      --secondary: #1f7cc1;
+      --accent: #f39c12;
+      --bg: #f4f8fc;
+      --text: #1b1f23;
+      --muted: #5b6570;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: var(--white);
+      padding: 70px 0 50px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.2;
+      margin: 0 0 10px;
+    }
+    .subtitle {
+      margin: 0 0 18px;
+      font-size: 17px;
+      opacity: 0.95;
+    }
+    .cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 11px 18px;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #1b1f23;
+    }
+    .btn-ghost {
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      color: var(--white);
+    }
+    .hero-card {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 14px;
+      padding: 18px;
+      backdrop-filter: blur(3px);
+    }
+    .hero-card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+    .hero-card p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.95;
+    }
+    .hero-illustration {
+      margin-top: 16px;
+      background: var(--white);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: -26px;
+    }
+    .stat {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: 0 8px 20px rgba(15, 76, 129, 0.08);
+      text-align: center;
+    }
+    .stat strong {
+      display: block;
+      font-size: 24px;
+      color: var(--primary);
+    }
+    section {
+      padding: 44px 0;
+    }
+    h2 {
+      margin: 0 0 12px;
+      color: var(--primary);
+      font-size: clamp(24px, 3vw, 34px);
+    }
+    .lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      max-width: 800px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .info-item {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 15px;
+      border-left: 4px solid var(--secondary);
+    }
+    .label {
+      margin: 0 0 5px;
+      color: var(--muted);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .value {
+      margin: 0;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .service {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    }
+    .service h3 { margin: 0 0 8px; color: var(--primary); }
+    .service p { margin: 0; color: var(--muted); }
+    .contact-box {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.06);
+    }
+    .contact-item {
+      padding: 10px 0;
+      border-bottom: 1px solid #ebeff3;
+    }
+    .contact-item:last-child { border-bottom: none; }
+    .contact-item a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    footer {
+      background: #0d2e4a;
+      color: #d7e4f2;
+      text-align: center;
+      padding: 18px 12px;
+      font-size: 14px;
+    }
+    @media (max-width: 900px) {
+      .hero,
+      .services,
+      .stats,
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <div>
+        <span class="badge">Doanh nghiệp đang hoạt động</span>
+        <h1>CÔNG TY TNHH THƯƠNG MẠI CƠ ĐIỆN TRÍ VIỆT</h1>
+        <p class="subtitle">TRI VIET MECHANICAL ELECTRICAL TRADING COMPANY LIMITED</p>
+        <p>
+          Đơn vị cung cấp giải pháp cơ điện và lắp đặt hệ thống điện chuyên nghiệp,
+          đồng hành cùng khách hàng doanh nghiệp với chất lượng thi công và dịch vụ hậu mãi tận tâm.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="tel:+84589500565">Gọi ngay: +84 589 500 565</a>
+          <a class="btn btn-ghost" href="mailto:castilhal04969@gmail.com">Gửi email cho chúng tôi</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Ảnh minh họa dịch vụ cơ điện</h3>
+        <p>Thiết kế và thi công hệ thống điện công trình dân dụng, công nghiệp và năng lượng.</p>
+        <div class="hero-illustration">
+          <svg viewBox="0 0 420 220" xmlns="http://www.w3.org/2000/svg" aria-label="Minh họa cơ điện">
+            <rect x="8" y="8" width="404" height="204" rx="12" fill="#e9f2fb"/>
+            <rect x="32" y="95" width="160" height="90" rx="8" fill="#0f4c81"/>
+            <rect x="46" y="62" width="95" height="32" rx="6" fill="#1f7cc1"/>
+            <circle cx="64" cy="190" r="14" fill="#2d3e50"/>
+            <circle cx="162" cy="190" r="14" fill="#2d3e50"/>
+            <rect x="205" y="36" width="180" height="150" rx="10" fill="#ffffff" stroke="#c8d7e6"/>
+            <rect x="225" y="56" width="64" height="38" rx="4" fill="#f39c12"/>
+            <rect x="300" y="56" width="64" height="38" rx="4" fill="#1f7cc1"/>
+            <rect x="225" y="104" width="139" height="18" rx="4" fill="#0f4c81"/>
+            <rect x="225" y="130" width="80" height="38" rx="4" fill="#dbe8f5"/>
+            <rect x="312" y="130" width="52" height="38" rx="4" fill="#dbe8f5"/>
+            <line x1="40" y1="38" x2="140" y2="38" stroke="#f39c12" stroke-width="6"/>
+            <circle cx="154" cy="38" r="8" fill="#f39c12"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container stats">
+        <div class="stat"><strong>0312405146</strong>Mã số thuế</div>
+        <div class="stat"><strong>2013</strong>Năm thành lập</div>
+        <div class="stat"><strong>20 tỷ</strong>Vốn điều lệ (VND)</div>
+        <div class="stat"><strong>HCM</strong>Khu vực hoạt động chính</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Thông tin doanh nghiệp</h2>
+        <p class="lead">
+          Công ty có trụ sở tại TP. Hồ Chí Minh, hoạt động trong lĩnh vực lắp đặt hệ thống điện
+          và các hạng mục cơ điện liên quan, với định hướng xây dựng giải pháp hiệu quả và an toàn.
+        </p>
+        <div class="info-grid">
+          <div class="info-item">
+            <p class="label">Tên doanh nghiệp</p>
+            <p class="value">CÔNG TY TNHH THƯƠNG MẠI CƠ ĐIỆN TRÍ VIỆT</p>
+          </div>
+          <div class="info-item">
+            <p class="label">Tên viết tắt</p>
+            <p class="value">TRI VIET MECHANICAL ELECTRICAL TRADING CO., LTD</p>
+          </div>
+          <div class="info-item">
+            <p class="label">Địa chỉ</p>
+            <p class="value">89/1/79 Đường số 8, Phường Tăng Nhơn Phú, TP. Hồ Chí Minh, Việt Nam</p>
+          </div>
+          <div class="info-item">
+            <p class="label">Người đại diện</p>
+            <p class="value">LÊ CÔNG TÁNH</p>
+          </div>
+          <div class="info-item">
+            <p class="label">Tình trạng</p>
+            <p class="value">Đang hoạt động</p>
+          </div>
+          <div class="info-item">
+            <p class="label">Cơ quan quản lý</p>
+            <p class="value">Thuế cơ sở 2 Thành phố Hồ Chí Minh</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Dịch vụ nổi bật</h2>
+        <p class="lead">
+          Tập trung vào các giải pháp cơ điện ứng dụng thực tế, đảm bảo tiến độ và tiêu chuẩn kỹ thuật.
+        </p>
+        <div class="services">
+          <article class="service">
+            <h3>Lắp đặt hệ thống điện năng lượng mặt trời</h3>
+            <p>Thi công trọn gói từ khảo sát, thiết kế đến lắp đặt vận hành, giúp tối ưu chi phí điện năng.</p>
+          </article>
+          <article class="service">
+            <h3>Lắp đặt hệ thống điện công trình</h3>
+            <p>Thực hiện các hạng mục điện cho nhà xưởng, văn phòng, cơ sở sản xuất với độ an toàn cao.</p>
+          </article>
+          <article class="service">
+            <h3>Bảo trì và nâng cấp hệ thống</h3>
+            <p>Kiểm tra định kỳ, xử lý sự cố và nâng cấp thiết bị nhằm đảm bảo hoạt động ổn định lâu dài.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Liên hệ hợp tác</h2>
+        <div class="contact-box">
+          <div class="contact-item"><strong>Điện thoại:</strong> <a href="tel:+84589500565">+84 589 500 565</a></div>
+          <div class="contact-item"><strong>Email:</strong> <a href="mailto:castilhal04969@gmail.com">castilhal04969@gmail.com</a></div>
+          <div class="contact-item"><strong>Website:</strong> www.trivietme.vn</div>
+          <div class="contact-item"><strong>Địa chỉ:</strong> 89/1/79 Đường số 8, Phường Tăng Nhơn Phú, TP. Hồ Chí Minh, Việt Nam</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 TRI VIET MECHANICAL ELECTRICAL TRADING CO., LTD - Mã số doanh nghiệp: 0312405146
+  </footer>
+</body>
+</html>
